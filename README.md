@@ -4,7 +4,7 @@
 
 Sparse-click point tracking for microscopy video. You click where an object is on a few frames. AnchorTrack fills in every other frame and tells you which frame to check next.
 
-It is a drop-in upgrade of the CPU interpolation in [RIPPLE](https://github.com/Le0nZim/ripple). It uses the same OpenCV DIS optical flow and the same clicks, and adds an appearance-aware global solver on top. AnchorTrack is not affiliated with the RIPPLE authors. `anchortrack/baseline.py` is a line-by-line port of RIPPLE's `segment_flow_blend` (MIT License, © the RIPPLE authors), kept so the comparison is apples to apples.
+It is a drop-in upgrade of the CPU interpolation in [RIPPLE v1.0.0](https://github.com/wadduwagelab/ripple/releases/tag/v1.0.0). It uses the same OpenCV DIS optical flow and the same clicks, and adds an appearance-aware global solver on top. AnchorTrack is not affiliated with the RIPPLE authors. `anchortrack/baseline.py` is a line-by-line port of RIPPLE's `segment_flow_blend` (MIT License, © the RIPPLE authors), kept so the comparison is apples to apples.
 
 ## Why RIPPLE's interpolation breaks
 
