@@ -6,6 +6,12 @@ authors:
   - family-names: Jayakody
     given-names: Dineth
     affiliation: "Old Dominion University"
+version: 1.0.0
+doi: 10.5281/zenodo.24913811
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24913811
+    description: "Zenodo archive of AnchorTrack"
 license: MIT
 repository-code: "https://github.com/dineth99-bit/AnchorTrack"
 abstract: >-
