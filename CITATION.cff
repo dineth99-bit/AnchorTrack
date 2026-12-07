@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "AnchorTrack: sparse-click point tracking for microscopy video"
+authors:
+  - family-names: Jayakody
+    given-names: Dineth
+    affiliation: "Old Dominion University"
+license: MIT
+repository-code: "https://github.com/dineth99-bit/AnchorTrack"
+abstract: >-
+  Sparse-click point tracking for microscopy video. AnchorTrack fills in
+  every frame between a few user clicks using appearance anchoring and a
+  global Viterbi solve over optical-flow and appearance candidates, and
+  suggests the most ambiguous frame to click next.
+keywords:
+  - point tracking
+  - microscopy
+  - optical flow
+  - interactive annotation

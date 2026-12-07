@@ -1,0 +1,28 @@
+{
+  "title": "AnchorTrack: sparse-click point tracking for microscopy video",
+  "description": "AnchorTrack is a sparse-click point tracker for microscopy video. The user clicks an object's position on a few frames; AnchorTrack fills in every other frame and suggests which frame to check next. It builds on the CPU interpolation of RIPPLE (same DIS optical flow and clicks) and adds appearance anchoring with click templates, a global Viterbi solve over candidate positions, self-calibration of flow trust from the user's own clicks, and min-marginal confidence for click suggestions. Includes the tracker, a synthetic microscopy benchmark, and results. Runs on CPU with NumPy, SciPy and OpenCV.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Jayakody, Dineth",
+      "affiliation": "Old Dominion University"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "point tracking",
+    "microscopy",
+    "optical flow",
+    "interactive annotation",
+    "Viterbi",
+    "active learning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/dineth99-bit/AnchorTrack",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
