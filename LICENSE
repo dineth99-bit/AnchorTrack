@@ -25,6 +25,7 @@ SOFTWARE.
 Third-party notice
 
 anchortrack/baseline.py is a port of segment_flow_blend from RIPPLE
-(https://github.com/Le0nZim/ripple), which is distributed under the MIT
+v1.0.0 (https://github.com/wadduwagelab/ripple/releases/tag/v1.0.0), which is
+distributed under the MIT
 License, copyright (c) the RIPPLE authors. That portion remains subject to
 RIPPLE's MIT License terms.
